@@ -1,0 +1,19 @@
+
+*{box-sizing:border-box}body{margin:0;background:#14161a;color:#eef1e6;font-family:'Arial Narrow',Arial,sans-serif}
+header{padding:20px 5vw;display:flex;gap:16px;align-items:center;border-bottom:4px solid #b6e332}
+.logo{width:56px;height:56px}h1{margin:0;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(26px,5vw,42px)}
+h1 span{color:#b6e332}.kicker{letter-spacing:.25em;font-size:12px;color:#9aa38f;text-transform:uppercase;font-weight:700}
+main{max-width:1150px;margin:auto;padding:22px 5vw 40px}.grid{display:grid;grid-template-columns:360px 1fr;gap:18px}@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:#1d2026;border:1px solid #333842;padding:18px}h2{margin-top:0;text-transform:uppercase;letter-spacing:.06em;font-size:19px;color:#b6e332}
+label{display:block;font-size:13px;font-weight:700;margin-top:12px;text-transform:uppercase;letter-spacing:.08em;color:#c8cfbc}
+input,select{width:100%;padding:10px;margin-top:4px;background:#111318;border:1px solid #454c59;color:#fff;font-size:16px}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+button{background:#b6e332;color:#14161a;border:0;padding:12px 18px;font-weight:800;text-transform:uppercase;cursor:pointer;margin-top:16px}
+button.ghost{background:transparent;color:#b6e332;border:2px solid #b6e332}button.small{padding:5px 10px;margin:0 4px 0 0;font-size:12px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.err{color:#ff8a7a;min-height:20px;margin-top:8px}.empty{color:#8b937e;font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+.stat{background:#b6e332;color:#14161a;padding:14px;text-align:center}.stat b{display:block;font-size:26px}.stat small{text-transform:uppercase;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px;border-bottom:1px solid #333842;text-align:right}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+canvas{width:100%;height:220px;background:#111318;border:1px solid #333842}.pr{color:#b6e332;font-weight:800}
+footer{text-align:center;padding:20px;border-top:4px solid #b6e332;color:#c8cfbc}
